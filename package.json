@@ -40,7 +40,6 @@
     "mobile",
     "native"
   ],
-  "version" : "1.0.18",
   "prettier" : "@ionic/prettier-config",
   "license" : "MIT",
   "files" : [
@@ -80,7 +79,6 @@
     "docgen" : "docgen --api SubscriptionsPlugin --output-readme README.md --output-json dist/docs.json",
     "verify:ios" : "xcodebuild -scheme SquareetlabsCapacitorSubscriptions -destination generic/platform=iOS"
   },
-  "name" : "@squareetlabs/capacitor-subscriptions",
   "contributors" : [
     {
       "email" : "alberto@squareet.com",
