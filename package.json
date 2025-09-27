@@ -1,6 +1,6 @@
 {
   "name": "@ptmkenny/capacitor-subscriptions",
-  "version": "1.0.18-test.1",
+  "version": "1.0.18-test.2",
   "description" : "A capacitor plugin which simplifies subscription handling - implementing StoreKit 2 and Google Billing 7",
   "main" : "dist/plugin.cjs.js",
   "author" : {
@@ -93,7 +93,7 @@
   ],
   "types" : "dist/esm/index.d.ts",
   "repository" : {
-    "url" : "git+https://github.com/squareetlabs/capacitor-subscriptions",
+    "url" : "git+https://github.com/ptmkenny/capacitor-subscriptions",
     "type" : "git"
   },
   "eslintConfig" : {

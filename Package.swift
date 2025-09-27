@@ -2,11 +2,11 @@
 import PackageDescription
 
 let package = Package(
-    name: "SquareetlabsCapacitorSubscriptions",
+    name: "PtmkennyCapacitorSubscriptions",
     platforms: [.iOS(.v14)],
     products: [
         .library(
-            name: "SquareetlabsCapacitorSubscriptions",
+            name: "PtmkennyCapacitorSubscriptions",
             targets: ["SubscriptionsPlugin"])
     ],
     dependencies: [
