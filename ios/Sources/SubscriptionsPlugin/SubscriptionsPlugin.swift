@@ -55,9 +55,11 @@ public class SubscriptionsPlugin: CAPPlugin, CAPBridgedPlugin {
             return
         }
 
+        let appAccountToken = call.getString("appAccountToken")
+
         Task {
             do {
-                let response = await implementation.purchaseProduct(productIdentifier)
+                let response = await implementation.purchaseProduct(productIdentifier, appAccountToken: appAccountToken)
                 call.resolve(response)
             }
         }

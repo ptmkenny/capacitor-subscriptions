@@ -15,8 +15,9 @@ export interface SubscriptionsPlugin {
   /**
    * Receives the product ID which the user wants to purchase and returns the transaction ID
    * @param options.productId contains the productIdentifier
+   * @param options.appAccountToken optional UUID string to associate the purchase with a user account
    */
-  purchaseProduct(options: { productIdentifier: string }): Promise< PurchaseProductResponse >;
+  purchaseProduct(options: { productIdentifier: string; appAccountToken?: string }): Promise< PurchaseProductResponse >;
 
 
   getCurrentEntitlements(): Promise< CurrentEntitlementsResponse >;

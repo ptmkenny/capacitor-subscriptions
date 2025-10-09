@@ -116,12 +116,13 @@ public class SubscriptionsPlugin extends Plugin {
     public void purchaseProduct(PluginCall call) {
 
         String productIdentifier = call.getString("productIdentifier");
+        String appAccountToken = call.getString("appAccountToken");
 
         if(productIdentifier == null) {
             call.reject("Must provide a productID");
         }
 
-        implementation.purchaseProduct(productIdentifier, call);
+        implementation.purchaseProduct(productIdentifier, appAccountToken, call);
 
     }
 

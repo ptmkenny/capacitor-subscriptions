@@ -87,8 +87,8 @@ import UIKit
     }
 
     @available(iOS 15.0.0, *)
-    @objc public func purchaseProduct(_ productIdentifier: String) async -> PluginCallResultData {
-        
+    @objc public func purchaseProduct(_ productIdentifier: String, appAccountToken: String?) async -> PluginCallResultData {
+
         do {
 
             guard let product: Product = await getProduct(productIdentifier) as? Product else {
@@ -97,7 +97,15 @@ import UIKit
                     "responseMessage": "Could not find a product matching the given productIdentifier"
                 ];
             };
-            let result: Product.PurchaseResult = try await product.purchase();
+
+            var purchaseOptions: [Product.PurchaseOption] = []
+
+            // Add appAccountToken if provided
+            if let tokenString = appAccountToken, let token = UUID(uuidString: tokenString) {
+                purchaseOptions.append(.appAccountToken(token))
+            }
+
+            let result: Product.PurchaseResult = try await product.purchase(options: Set(purchaseOptions));
 
             switch result {
 
